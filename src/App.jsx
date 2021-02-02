@@ -8,7 +8,7 @@ import "./styles/styles.scss"
 const App = () => (
   <Provider store={store}>
     <main>
-      <h1>Rosario Central</h1>
+      <h1>Formacion Rosario Central</h1>
       <Jugadores />
       <EquipoSeleccionado />
     </main>
