@@ -1,6 +1,6 @@
 # Formación Redux
 
-### Formación hecha con `Redux` y `SCSS` para el diseño de la página
+Formación hecha con `Redux` y `SCSS` para el diseño de la página
 
 ## Configuración
 
